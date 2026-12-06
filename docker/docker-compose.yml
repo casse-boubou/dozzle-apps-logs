@@ -1,7 +1,7 @@
 services:
   dozzle_apps_logs:
     container_name: dozzle_apps_logs
-    image: ghcr.io/casse-boubou/dozzle-apps-logs:v1.0.4@sha256:4a601033bbcf472985f65ee11157c5475e3b10a2f8566204cc347843da66d9d9
+    image: ghcr.io/casse-boubou/dozzle-apps-logs:v1.0.5@sha256:6166baaa71a523116276a7859b14a0af8a1908c747441f5961e38b82d5e99b53
     environment:
       - TZ=Etc/UTC
     volumes:
